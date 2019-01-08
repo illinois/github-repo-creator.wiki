@@ -31,3 +31,5 @@ To add all users in an LDAP group, go to the organization homepage and click "Te
 - For Instructors/TAs (based on the "Edit Staff" in my. portal): `cn=xx-###-stf,ou=cs,ou=staff,ou=classes,ou=usersandgroups,ou=engineering,ou=urbana,dc=ad,dc=uillinois,dc=edu`
 
 - For Graders (based off "Edit Graders" in my. portal): `cn=xx-###-grd,ou=cs,ou=staff,ou=classes,ou=usersandgroups,ou=engineering,ou=urbana,dc=ad,dc=uillinois,dc=edu`
+
+**NOTE**: These are one-line strings without any newlines or spaces.
