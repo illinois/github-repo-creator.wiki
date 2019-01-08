@@ -1,5 +1,3 @@
-# Overview
-
 The `github-repo-creator` service is provided at Illinois to create local, secure, and course-managed git repositories hosted on Illinois' GitHub Enterprise (GHE) hosted on Illinois servers (https://github-dev.cs.illinois.edu/).
 
 Use https://forms.illinois.edu/sec/8414298 to request a course-managed git repository for your course.
