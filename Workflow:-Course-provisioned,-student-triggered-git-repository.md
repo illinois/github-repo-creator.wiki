@@ -14,24 +14,6 @@ This approach attempts to marry the consistency and security of course-owned and
 
 These steps should be done once, usually by the lead instructor to setup the organization for the semester.
 
-1. Create a per-semester organization on GitHub Enterprise.
-    * https://github-dev.cs.illinois.edu/organizations/new
-    * Name it something like `cs999-sp19`
-    * You can skip the "Add members" step.
-1. Give access to course staff based on AD groups.
-    * Under your organization, click **Teams**.
-    * Choose **New team**
-    * Create an `Instructors / TAs` team with an LDAP group similar to:<br>
-    `cn=cs-999-stf,ou=cs,ou=staff,ou=classes,ou=usersandgroups,ou=engineering,ou=urbana,dc=ad,dc=uillinois,dc=edu`
-        * Replace `cs-999` with your course pattern.
-        * If the course is in a different department, adjust `ou=cs` appropriately. i.e. `cn=ece-999-stf,ou=ece,...`
-1. If you use grader groups, setup a team for them as well.
-    * `cn=cs-999-grd,ou=cs,ou=graders,ou=classes,ou=usersandgroups,ou=engineering,ou=urbana,dc=ad,dc=uillinois,dc=edu`
-1. Adjust the organization settings.
-    * From your organization main page, click **Settings**.
-    * Under Member privileges on the left:
-        * **Uncheck** "Allow members to create repositories for this organization".
-        * Set "Default repository permissions" to **None**.
 1. Create a `_release` repository in your organization.
     * Set it **Public**.
 1. Request force pushes disabled for that organization.
@@ -52,7 +34,7 @@ Tips:
 
 ### Grade returning
 
-For Fall 2018, CS 225 is planning on returning grades to students in a `_grades` branch in the student's repository. Putting grades in a separate branch reduces any conflicts between the student's working branch (`master`) and the `_grades` branch. Students will be instructed not to update files in the `_grades` branch.
+Release grades to students in a `_grades` branch in the student's repository. Putting grades in a separate branch reduces any conflicts between the student's working branch (`master`) and the `_grades` branch. Students will be instructed not to update files in the `_grades` branch.
 
 ### CS225 user documentation
 
